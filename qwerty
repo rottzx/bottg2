@@ -10,7 +10,7 @@
 <body>
     <div id="main">
         <h1>Онлайн магазин</h1>
-        <img src="https://avatars.mds.yandex.net/i?id=f53805ab42a551a591544fa2a4c3e54e_l-4600590-images-thumbs&n=13">
+        <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png">
         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium ipsum magni, malestias.</p>
         <button id="buy">Купить</button>
     </div>
